@@ -4,11 +4,19 @@
 <style>body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:22px}h2{font-size:17px;margin-top:28px}small{color:#666}</style></head>
 <body>
 <h1>전쟁은 어려워 개인정보처리방침</h1>
-<small>시행일: 2026-11-11 · 위리드코퍼레이션 (support@welead.fun)</small>
+<small>시행일: 2026-11-15 · 위리드코퍼레이션 (support@welead.fun)</small>
 
 <h2>1. 수집하는 정보</h2>
-<p>이 게임은 회원가입이 없고, 이름·이메일·전화번호 등 개인정보를 수집하지 않습니다. 게임 진행(파편·기술·기록·설정)은 기기 안에만 저장되며 서버로 보내지 않습니다.</p>
-
+<p>이 게임은 회원가입이 없고, 이름·이메일·전화번호 등 직접 식별 정보를 수집하지 않습니다. 게임 진행(파편·기술·기록·설정)은 기기 안에 저장됩니다.</p>
+<p>게임을 개선하고 광고 성과를 재기 위해 아래 도구가 자동으로 정보를 처리합니다.</p>
+<ul>
+<li><b>Google Firebase Analytics</b> — 앱 인스턴스 ID, 기기·OS 정보, 대략적 지역(국가), 게임 안 이벤트(판 시작·결과, 튜토리얼 진행, 구매·광고 시청 여부). 목적: 이용 통계, 난이도·성장 조정, 광고 성과 측정(Google Ads). Google BigQuery 로 내보내 분석합니다.</li>
+<li><b>Google Firebase Crashlytics</b> — 앱 비정상 종료·오류 기록(오류 내용, 기기·OS·앱 버전). 목적: 오류 수정.</li>
+<li><b>Google Firebase Remote Config</b> — 게임 설정 값(난이도 배율·기간 이벤트)을 받기 위한 Firebase 설치 ID. 목적: 앱 업데이트 없이 난이도·이벤트 조정.</li>
+<li><b>Google Firebase Cloud Messaging</b> — 알림을 보내기 위한 기기 등록 토큰, 공지 주제(전체·언어) 구독. 목적: 출석 보급·공지 알림. 알림은 기기 설정이나 게임 설정 › 알림에서 끌 수 있습니다.</li>
+<li><b>Meta 앱 이벤트(Facebook SDK)</b> — 앱 설치·실행, 인앱 구매 여부·금액, 광고 식별자(ADID). 목적: Meta(Facebook·Instagram) 광고 성과 측정. 기기 설정에서 광고 식별자를 재설정하거나 삭제하면 광고 추적에 쓰이지 않습니다.</li>
+</ul>
+<p>위 정보는 각 제공자(Google, Meta)의 서버에서 처리되며, 보관 기간은 Firebase Analytics 14개월, Crashlytics 90일, Meta 정책에 따릅니다. 판매하지 않습니다.</p>
 <h2>2. 광고</h2>
 <p>무료 버전은 보상형 광고(Google AdMob)를 사용자가 선택했을 때만 보여줍니다. 이때 Google의 광고 SDK가 광고 식별자(ADID/IDFA)와 기기 정보를 광고 제공·측정 목적으로 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google 개인정보처리방침</a>을 참고하세요. 기기 설정에서 광고 식별자 재설정·맞춤 광고 끄기를 할 수 있습니다. 프리미엄 해금을 구매하면 광고가 표시되지 않습니다. 유럽 등 일부 지역에서는 처음 실행할 때 광고 개인정보 동의 창이 뜨며, 게임의 설정 › 「광고 개인정보 선택」에서 언제든 바꿀 수 있습니다.</p>
 
@@ -16,7 +24,7 @@
 <p>인앱 결제는 Google Play 결제 시스템이 처리하며, 저희는 결제 수단 정보를 받지 않습니다. 구매 복원은 Google 계정의 구매 기록으로 이루어집니다.</p>
 
 <h2>4. 오류 기록</h2>
-<p>게임이 비정상 종료되면 오류 내용(메시지·버전)을 기기 안에 최대 20건 저장해 복구에 씁니다. 외부로 전송하지 않습니다.</p>
+<p>게임이 비정상 종료되면 오류 내용(메시지·버전)을 기기 안에 최대 20건 저장해 복구에 씁니다. 같은 내용을 Firebase Crashlytics 로 보내 오류를 고칩니다(1항).</p>
 
 <h2>5. 아동</h2>
 <p>이 게임은 13세 미만 아동을 대상으로 하지 않으며 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
@@ -26,6 +34,6 @@
 
 <hr>
 <h1>Privacy Policy (English)</h1>
-<p>This game has no accounts and collects no personal information. Progress and settings are stored on your device only.</p>
-<p>The free version shows rewarded ads (Google AdMob) only when you choose to watch them; Google's SDK may process the advertising ID and device information for ad delivery and measurement (see <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>). The premium unlock removes ads. In some regions (e.g. the EEA and UK) a consent prompt for ad privacy is shown on first launch; you can change your choice any time under Settings › Ad privacy choices. The game is not directed to children under 13. In-app purchases are handled by Google Play; we never receive payment details. Crash details are kept on the device (max 20) for recovery and are never uploaded. Contact: support@welead.fun</p>
+<p>This game has no accounts and collects no directly identifying information. Progress and settings are stored on your device. To improve the game and measure ad performance, Google Firebase Analytics (app instance ID, device/OS, country, in-game events such as runs, tutorial progress, purchases and ad views), Firebase Crashlytics (crash and error reports), Firebase Remote Config (a Firebase installation ID, to receive game settings such as difficulty multipliers and limited-time events), Firebase Cloud Messaging (a device token and announcement topics, to send daily-supply and notice notifications — turn them off in device settings or Settings › Notifications) and Meta App Events / Facebook SDK (installs, app opens, in-app purchases and amounts, advertising ID — for measuring Meta ads) process data on Google’s and Meta’s servers. Data is not sold. You can reset or delete your advertising ID in device settings.</p>
+<p>The free version shows rewarded ads (Google AdMob) only when you choose to watch them; Google's SDK may process the advertising ID and device information for ad delivery and measurement (see <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>). The premium unlock removes ads. In some regions (e.g. the EEA and UK) a consent prompt for ad privacy is shown on first launch; you can change your choice any time under Settings › Ad privacy choices. The game is not directed to children under 13. In-app purchases are handled by Google Play; we never receive payment details. Crash details are kept on the device (max 20) for recovery and are also sent to Firebase Crashlytics to fix bugs. Contact: support@welead.fun</p>
 </body></html>
