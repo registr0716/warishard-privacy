@@ -1,42 +1,118 @@
 <!doctype html>
 <html lang="ko">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>전쟁은 어려워 개인정보처리방침</title>
-<style>body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:22px}h2{font-size:17px;margin-top:28px}small{color:#666}</style></head>
+<style>body{font:15px/1.6 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:22px}h2{font-size:17px;margin-top:28px}h3{font-size:15px;margin-top:18px}small{color:#666}table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f4f4f4}</style></head>
 <body>
 <h1>전쟁은 어려워 개인정보처리방침</h1>
-<small>시행일: 2026-11-17 · 위리드코퍼레이션 (support@welead.fun)</small>
+<small>시행일: 2026-11-22 (이전 판: 2026-11-17 — 온라인 기능 추가로 개정) · 주식회사 위리드코퍼레이션 (support@welead.fun)</small>
 
 <h2>1. 수집하는 정보</h2>
-<p>이 게임은 회원가입이 없고, 이름·이메일·전화번호 등 직접 식별 정보를 수집하지 않습니다. 게임 진행(파편·기술·기록·설정)은 기기 안에 저장됩니다.</p>
+<h3>1-1. 기본(계정 없이)</h3>
+<p>게임은 계정 없이 시작할 수 있으며, 게임 진행(파편·기술·기록·설정)은 기기 안에 저장됩니다. 이 단계에서는 이름·이메일·전화번호 등 직접 식별 정보를 받지 않습니다.</p>
+
+<h3>1-2. 온라인 기능(선택)</h3>
+<p>주간 아레나 전체 순위·공동 토벌·진지 공략전·클라우드 저장·리플레이 공유·우편함을 쓸 때 아래 정보를 서버에 저장합니다. 온라인 기능은 익명 계정으로 시작하며, 원하면 Google 계정을 연결할 수 있습니다.</p>
+<table>
+<tr><th>구분</th><th>항목</th><th>수집 시점</th></tr>
+<tr><td>계정</td><td>서비스 이용자 식별자(Firebase 익명 계정 ID), 닉네임</td><td>온라인 기능을 처음 쓸 때</td></tr>
+<tr><td>계정 연결(선택)</td><td>Google 계정 식별자·이메일 주소(Google 이 제공하는 범위)</td><td>「Google 계정 연결」을 누를 때</td></tr>
+<tr><td>게임 기록</td><td>주간 아레나·시즌·공동 토벌·진지 공략전 기록(판 입력 기록·점수·영웅·군단 성장 수치), 진지 배치, 신고 내역</td><td>기록을 서버에 올릴 때</td></tr>
+<tr><td>클라우드 저장</td><td>게임 진행 데이터(저장 코드), 저장 시각, 기기 종류(앱/웹), 앱 버전</td><td>로그인 상태에서 자동(판 끝·로비)</td></tr>
+<tr><td>공유 리플레이</td><td>판 입력 기록·닉네임</td><td>「리플레이 공유」를 누를 때</td></tr>
+<tr><td>우편함·접속 기록</td><td>마지막 접속 시각, 앱 버전, 기기 종류(앱/웹), 앱 언어, 받은 우편</td><td>우편함을 열 때</td></tr>
+<tr><td>푸시 알림(선택)</td><td>기기 푸시 알림 토큰(Firebase Cloud Messaging 등록 토큰), 기기 종류, 앱 언어, 등록 시각</td><td>온라인 기능을 쓰고, 알림을 허용했으며, 게임 설정의 알림이 켜져 있을 때</td></tr>
+<tr><td>결제</td><td>구매 토큰·주문 번호·상품 ID·결제 상태(환불 여부)</td><td>인앱 결제 때(서버에서 결제 확인)</td></tr>
+</table>
+
+<h3>1-3. 자동으로 처리되는 정보</h3>
 <p>게임을 개선하고 광고 성과를 재기 위해 아래 도구가 자동으로 정보를 처리합니다.</p>
 <ul>
 <li><b>Google Firebase Analytics</b> — 앱 인스턴스 ID, 기기·OS 정보, 대략적 지역(국가), 게임 안 이벤트(판 시작·결과, 튜토리얼 진행, 구매·광고 시청 여부). 목적: 이용 통계, 난이도·성장 조정, 광고 성과 측정(Google Ads). Google BigQuery 로 내보내 분석합니다.</li>
 <li><b>Google Firebase Crashlytics</b> — 앱 비정상 종료·오류 기록(오류 내용, 기기·OS·앱 버전). 목적: 오류 수정.</li>
 <li><b>Google Firebase Remote Config</b> — 게임 설정 값(난이도 배율·기간 이벤트)을 받기 위한 Firebase 설치 ID. 목적: 앱 업데이트 없이 난이도·이벤트 조정.</li>
-<li><b>Google Firebase Cloud Messaging</b> — 알림을 보내기 위한 기기 등록 토큰, 공지 주제(전체·언어) 구독. 목적: 출석 보급·공지 알림. 알림은 기기 설정이나 게임 설정 › 알림에서 끌 수 있습니다.</li>
+<li><b>Google Firebase Cloud Messaging</b> — 알림을 보내기 위한 기기 등록 토큰, 공지 주제(전체·언어) 구독. 목적: 출석 보급·공지 알림.</li>
 <li><b>Meta 앱 이벤트(Facebook SDK)</b> — 앱 설치·실행, 인앱 구매 여부·금액, 광고 식별자(ADID). 목적: Meta(Facebook·Instagram) 광고 성과 측정. 기기 설정에서 광고 식별자를 재설정하거나 삭제하면 광고 추적에 쓰이지 않습니다.</li>
 </ul>
-<p>위 정보는 각 제공자(Google, Meta)의 서버에서 처리되며, 보관 기간은 Firebase Analytics 14개월, Crashlytics 90일, Meta 정책에 따릅니다. 판매하지 않습니다.</p>
-<h2>2. 광고</h2>
+<p>개인정보를 판매하지 않습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<ul>
+<li>순위표·시즌 티어·공동 토벌 기여 순위 표시, 부정 기록 방지(서버가 판을 다시 계산해 점수를 확인합니다)</li>
+<li>기기 변경·재설치 때 진행 복구(클라우드 저장), 계정 연결</li>
+<li>다른 이용자에게 닉네임·기록 표시(순위표·원군 이름·진지 공략 알림), 부적절한 닉네임 신고 처리</li>
+<li>운영 공지·이벤트 안내 푸시, 개별 고객 응대 알림(보상 지급·문의 답변 안내 등 운영자가 개별로 보내는 알림). 행동을 분석해 자동으로 보내는 맞춤형 광고 푸시는 하지 않습니다.</li>
+<li>결제 확인, 환불된 결제의 상품 회수, 고객 문의 응대·부정 이용 조사</li>
+<li>이용 통계·오류 수정·광고 제공과 성과 측정(1-3항)</li>
+</ul>
+
+<h2>3. 보관 기간</h2>
+<table>
+<tr><th>정보</th><th>기간</th></tr>
+<tr><td>계정·닉네임·클라우드 저장·진지·우편·접속 기록</td><td>계정 삭제 때까지</td></tr>
+<tr><td>주간 아레나·공동 토벌 기록</td><td>해당 주가 끝나고 1년 뒤 자동 삭제</td></tr>
+<tr><td>시즌 순위·진지 공략 시즌 기록</td><td>해당 시즌이 끝나고 1년 뒤 자동 삭제</td></tr>
+<tr><td>공유 리플레이</td><td>공유한 날로부터 30일 뒤 자동 삭제</td></tr>
+<tr><td>신고 기록</td><td>신고 후 1년 뒤 자동 삭제</td></tr>
+<tr><td>푸시 알림 토큰</td><td>알림을 끄거나 계정을 삭제하거나 토큰이 무효가 되면 즉시 삭제(한 계정에 기기 5대까지)</td></tr>
+<tr><td>운영자 작업 기록(감사 기록)</td><td>작업 후 1년 뒤 자동 삭제</td></tr>
+<tr><td>결제 기록</td><td>「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 5년(계정을 삭제하면 이용자 식별자를 지운 채 보관)</td></tr>
+<tr><td>Firebase Analytics / Crashlytics</td><td>Google 보관 설정에 따름(Analytics 최대 14개월, Crashlytics 90일), Meta 정보는 Meta 정책에 따름</td></tr>
+</table>
+
+<h2>4. 처리 위탁·국외 이전</h2>
+<table>
+<tr><th>받는 자</th><th>국가</th><th>항목</th><th>목적</th></tr>
+<tr><td>Google LLC (Firebase Authentication·Cloud Firestore·Cloud Functions·Hosting)</td><td>대한민국 서울 리전(asia-northeast3)에 저장, 운영·지원은 미국</td><td>1-2항의 계정·게임 기록·클라우드 저장·우편·결제 확인 정보</td><td>계정·서버 저장·기록 검증</td></tr>
+<tr><td>Google LLC (Firebase Analytics·Crashlytics·Remote Config·Cloud Messaging)</td><td>미국</td><td>1-3항 정보, 푸시 알림 토큰·알림 내용</td><td>이용 통계·오류 수정·설정 전달·알림 전송</td></tr>
+<tr><td>Google LLC (Google Play 결제·Play Developer API)</td><td>미국</td><td>구매 토큰·주문 번호</td><td>결제·환불 확인</td></tr>
+<tr><td>Meta Platforms, Inc.</td><td>미국</td><td>1-3항 Meta 앱 이벤트 정보</td><td>광고 성과 측정</td></tr>
+<tr><td>Google LLC (AdMob), Bytedance Pte. Ltd. (Pangle), Unity Technologies</td><td>미국·싱가포르</td><td>광고 식별자·기기 정보·광고 상호작용(5항)</td><td>광고 제공·측정·사기 방지</td></tr>
+</table>
+<p>이전 시기·방법: 서비스를 이용할 때 네트워크로 전송합니다(전송 구간 암호화).</p>
+
+<h2>5. 광고</h2>
 <p>무료 버전은 보상형 광고(Google AdMob)를 사용자가 선택했을 때만 보여줍니다. 이때 Google의 광고 SDK가 광고 식별자(ADID/IDFA)와 기기 정보를 광고 제공·측정 목적으로 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google 개인정보처리방침</a>을 참고하세요. 광고는 Google AdMob 미디에이션으로 여러 광고 네트워크가 함께 입찰하며, 이때 <b>Pangle(Bytedance Pte. Ltd., 싱가포르)</b>과 <b>Unity Ads(Unity Technologies, 미국)</b>도 광고 식별자·기기 정보(기종·OS·언어·대략적 지역)·광고 상호작용 정보를 광고 제공·측정·사기 방지 목적으로 처리합니다. 이 정보는 광고를 볼 때 해당 국가로 전송되며, 각 사 정책에 따라 보관됩니다(<a href="https://www.pangleglobal.com/privacy">Pangle</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>). 기기 설정에서 광고 식별자 재설정·맞춤 광고 끄기를 할 수 있습니다. 프리미엄 해금을 구매하면 광고가 표시되지 않습니다. 유럽 등 일부 지역에서는 처음 실행할 때 광고 개인정보 동의 창이 뜨며, 게임의 설정 › 「광고 개인정보 선택」에서 언제든 바꿀 수 있습니다.</p>
 
-<h2>3. 결제</h2>
-<p>인앱 결제는 Google Play 결제 시스템이 처리하며, 저희는 결제 수단 정보를 받지 않습니다. 구매 복원은 Google 계정의 구매 기록으로 이루어집니다.</p>
+<h2>6. 결제</h2>
+<p>인앱 결제는 Google Play 결제 시스템이 처리하며, 저희는 결제 수단 정보를 받지 않습니다. 결제가 올바른지 서버에서 Google Play 에 구매 토큰을 확인하고, 환불·취소된 결제로 지급된 재화는 회수합니다. 구매 복원은 Google 계정의 구매 기록으로 이루어집니다.</p>
 
-<h2>4. 오류 기록</h2>
-<p>게임이 비정상 종료되면 오류 내용(메시지·버전)을 기기 안에 최대 20건 저장해 복구에 씁니다. 같은 내용을 Firebase Crashlytics 로 보내 오류를 고칩니다(1항).</p>
+<h2>7. 이용자의 권리와 계정 삭제</h2>
+<ul>
+<li>닉네임 변경(7일에 1회), Google 계정 연결·해제, 클라우드 저장·불러오기를 게임 안에서 직접 할 수 있습니다.</li>
+<li>게임 설정의 「알림」을 끄면 서버의 푸시 알림 토큰이 지체 없이 삭제되고 개별 알림도 오지 않습니다.</li>
+<li><b>계정 삭제</b>: 게임 안 <b>설정 › 계정·온라인 › 계정 삭제</b>(두 번 확인) 또는 <a href="delete.html">계정 삭제 안내 페이지</a>의 방법(메일 요청)으로 할 수 있습니다. 삭제하면 서버의 계정·닉네임·순위·공동 토벌 기여·진지·클라우드 저장·공유 리플레이·우편·푸시 알림 토큰이 지체 없이 삭제되며 되돌릴 수 없습니다. 기기 안의 게임 진행은 남습니다.</li>
+<li>열람·정정·삭제·처리정지 요구와 문의: support@welead.fun</li>
+</ul>
 
-<h2>5. 아동</h2>
-<p>이 게임은 13세 미만 아동을 대상으로 하지 않으며 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+<h2>8. 운영자 조회와 기록</h2>
+<p>고객 문의 응대와 부정 이용 조사를 위해 운영자가 이용자의 계정 상태·게임 진행 요약·결제/환불 기록·받은 우편·신고 내역을 조회할 수 있습니다. 조회는 지정된 관리자 계정 1개만 할 수 있고, 조회·변경할 때마다 기록(누가·언제·무엇을)이 남습니다. 운영자 화면은 저장 코드·푸시 토큰 값·전체 이메일을 보여 주지 않습니다. 운영자가 닉네임을 숨기거나 바꾼 경우 게임 우편함으로 알립니다.</p>
 
-<h2>6. 변경</h2>
-<p>방침이 바뀌면 이 페이지에서 알립니다. 문의: support@welead.fun</p>
+<h2>9. 아동</h2>
+<p>이 게임은 만 14세 미만 아동을 대상으로 하지 않습니다. 온라인 기능은 닉네임 외에 연락처를 받지 않으며 이용자 간 대화(채팅·쪽지) 기능이 없습니다. 법정대리인 동의 없이 만 14세 미만 아동의 정보가 저장된 사실을 알게 되면 지체 없이 삭제합니다.</p>
 
-<h2>7. 개인정보 보호책임자</h2>
+<h2>10. 오류 기록</h2>
+<p>게임이 비정상 종료되면 오류 내용(메시지·버전)을 기기 안에 최대 20건 저장해 복구에 씁니다. 같은 내용을 Firebase Crashlytics 로 보내 오류를 고칩니다(1-3항).</p>
+
+<h2>11. 안전성 확보</h2>
+<p>모든 전송은 암호화(HTTPS)됩니다. 서버의 클라우드 저장·우편·계정 정보는 인증된 본인과 지정된 관리자만 읽을 수 있도록 접근 규칙으로 막고, 순위표·공동 토벌·진지 공략에 쓰이는 항목(익명 계정 ID·닉네임·티어·점수·영웅·판 입력 기록·군단 구성·진지 배치)만 다른 이용자에게 공개됩니다. 공유 리플레이는 링크를 아는 사람만 볼 수 있습니다.</p>
+
+<h2>12. 변경</h2>
+<p>방침이 바뀌면 이 페이지와 게임 안에서 알립니다. 문의: support@welead.fun</p>
+
+<h2>13. 개인정보 보호책임자</h2>
 <p>정종혁, 이광섭 (주식회사 위리드코퍼레이션) · 대표번호 070-4277-1388 · support@welead.fun · 서울특별시 광진구 광나루로 478, 광진경제허브센터 도약관 306호</p>
 
 <hr>
 <h1>Privacy Policy (English)</h1>
-<p>This game has no accounts and collects no directly identifying information. Progress and settings are stored on your device. To improve the game and measure ad performance, Google Firebase Analytics (app instance ID, device/OS, country, in-game events such as runs, tutorial progress, purchases and ad views), Firebase Crashlytics (crash and error reports), Firebase Remote Config (a Firebase installation ID, to receive game settings such as difficulty multipliers and limited-time events), Firebase Cloud Messaging (a device token and announcement topics, to send daily-supply and notice notifications — turn them off in device settings or Settings › Notifications) and Meta App Events / Facebook SDK (installs, app opens, in-app purchases and amounts, advertising ID — for measuring Meta ads) process data on Google’s and Meta’s servers. Data is not sold. You can reset or delete your advertising ID in device settings.</p>
-<p>The free version shows rewarded ads (Google AdMob) only when you choose to watch them; Google's SDK may process the advertising ID and device information for ad delivery and measurement (see <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>). Ads are served through Google AdMob mediation, where Pangle (Bytedance Pte. Ltd., Singapore) and Unity Ads (Unity Technologies, USA) also bid and may process the advertising ID, device information and ad interactions for ad delivery, measurement and fraud prevention; this data is transferred to those countries when an ad is shown (<a href="https://www.pangleglobal.com/privacy">Pangle</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>). The premium unlock removes ads. In some regions (e.g. the EEA and UK) a consent prompt for ad privacy is shown on first launch; you can change your choice any time under Settings › Ad privacy choices. The game is not directed to children under 13. In-app purchases are handled by Google Play; we never receive payment details. Crash details are kept on the device (max 20) for recovery and are also sent to Firebase Crashlytics to fix bugs. Contact: support@welead.fun. Privacy officer: 정종혁, 이광섭 (WeLead Corporation, +82-70-4277-1388).</p>
+<small>Effective: 2026-11-22 (previous version 2026-11-17 — revised for online features) · WeLead Corporation (support@welead.fun)</small>
+<p><b>Without an account.</b> You can play without an account; progress and settings are stored on your device and we receive no directly identifying information.</p>
+<p><b>Online features (optional).</b> When you use the weekly arena global ranking, co-op raid, fort raids, cloud save, replay sharing or the mailbox, we store on our server: an anonymous Firebase account ID and your nickname; if you link a Google account, its identifier and email address; your arena/season/raid/fort records (run inputs, scores, hero and army stats), fort layouts and reports; your cloud save (save code, time, device type, app version); shared replays; last visit time, app version, device type and language; and, if notifications are on, a push notification token. Purchases are verified on our server with the purchase token and order ID; refunded purchases are clawed back.</p>
+<p><b>Automatically processed.</b> Google Firebase Analytics (app instance ID, device/OS, country, in-game events), Crashlytics (crash reports), Remote Config (installation ID), Cloud Messaging (device token, notice topics) and Meta App Events (installs, opens, purchases, advertising ID) process data to improve the game and measure ads. We do not sell personal data.</p>
+<p><b>Retention.</b> Account, nickname, cloud save, fort, mail and visit data: until you delete your account. Weekly arena and raid records: deleted automatically one year after the week ends; season and fort-season records: one year after the season ends. Shared replays: 30 days. Reports and operator audit logs: one year. Push tokens: deleted as soon as you turn notifications off, delete your account or the token becomes invalid (max 5 devices). Purchase records: 5 years as required by Korean e-commerce law (with your identifier removed if you delete your account). Analytics/Crashlytics follow Google's retention (up to 14 months / 90 days).</p>
+<p><b>Processors and transfers.</b> Google LLC (Firebase — stored in the Seoul region asia-northeast3, with operations and support in the USA; Google Play billing), Meta Platforms, Inc. (USA), and ad networks via AdMob mediation: Google AdMob, Pangle (Bytedance Pte. Ltd., Singapore) and Unity Ads (Unity Technologies, USA). Data is sent over encrypted connections when you use the service.</p>
+<p><b>Ads.</b> The free version shows rewarded ads only when you choose to watch them; ad SDKs may process the advertising ID, device information and ad interactions for delivery, measurement and fraud prevention (<a href="https://policies.google.com/technologies/partner-sites">Google</a>, <a href="https://www.pangleglobal.com/privacy">Pangle</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>). The premium unlock removes ads. In some regions a consent prompt is shown on first launch; change it any time under Settings › Ad privacy choices.</p>
+<p><b>Your rights and account deletion.</b> Change your nickname (once every 7 days), link or unlink Google, and save or load your cloud save in the game. Delete your account in <b>Settings › Account & online › Delete account</b> (confirm twice) or follow the <a href="delete.html">account deletion page</a> (email request). Deletion removes your server account, nickname, rankings, raid contributions, forts, cloud save, shared replays, mail and push tokens immediately and cannot be undone; progress on your device stays. Requests: support@welead.fun.</p>
+<p><b>Operator access.</b> To answer support requests and investigate abuse, a single designated admin account can view an account summary, progress summary, purchase/refund history, mail and reports; every view and change is logged. Save codes, push token values and full emails are not shown.</p>
+<p><b>Children.</b> The game is not directed to children under 14 (under 13 outside Korea). Online features collect no contact details besides a nickname and have no chat. If we learn that data of a child under 14 was stored without guardian consent, we delete it.</p>
+<p>Crash details are kept on the device (max 20) for recovery and sent to Firebase Crashlytics. All transfers are encrypted (HTTPS). Your cloud save, mail and account data on the server can only be read by you and the designated admin; only what rankings, raids and fort raids use (anonymous account ID, nickname, tier, score, hero, run inputs, army setup, fort layout) is visible to other players. Shared replays can only be opened by people with the link. Privacy officer: 정종혁, 이광섭 (WeLead Corporation, +82-70-4277-1388, support@welead.fun).</p>
 </body></html>
